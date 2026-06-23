@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <title>Digital Train Tracks Builder</title>
+    <script type="module" crossorigin src="/assets/index-De_r2V1S.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-0mGHrxtn.css">
+  </head>
+  <body>
+    <div id="app"></div>
+    <!-- UI Overlay container -->
+    <div id="ui-layer">
+      <!-- Top Left: Mode Selection -->
+      <div id="top-left-ui" class="ui-panel">
+        <button id="btn-mode-free" class="active">自由に作る</button>
+        <button id="btn-mode-template">お手本モード</button>
+        <button id="btn-mode-preset">プリセットモード</button>
+      </div>
+
+      <!-- Top Right: Camera/Train Controls -->
+      <div id="top-right-ui" class="ui-panel">
+        <button id="btn-train-shinkansen" class="active">新幹線</button>
+        <button id="btn-train-steam">汽車</button>
+        <button id="btn-camera-toggle">視点切替</button>
+      </div>
+
+      <!-- Bottom: Toolbar -->
+      <div id="bottom-ui" class="ui-panel">
+        <button class="track-btn active" data-type="straight">まっすぐ</button>
+        <button class="track-btn" data-type="curve">カーブ</button>
+        <button class="track-btn" data-type="cross">こうさ</button>
+        <button class="track-btn" data-type="slopeUp">のぼりざか</button>
+        <button class="track-btn" data-type="slopeDown">くだりざか</button>
+        <button class="track-btn" data-type="delete">けしごむ</button>
+        <button id="btn-clear-all" class="danger">ぜんぶ消す</button>
+      </div>
+
+      <!-- Start/Stop Train -->
+      <button id="btn-play-train">▶</button>
+    </div>
+
+  </body>
+</html>
